@@ -1,0 +1,11 @@
+<linker>
+	<assembly fullname="Assembly-CSharp" ignoreIfMissing="1">
+		<type fullname="UIController">
+			<method name="OnLamp1ValueChange"/>
+			<method name="OnLamp2ValueChange"/>
+			<method name="OnLamp3ValueChange"/>
+			<method name="OnLamp4ValueChange"/>
+			<method name="OnLamp5ValueChange"/>
+		</type>
+	</assembly>
+</linker>
